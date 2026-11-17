@@ -1,0 +1,7 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "bloss_connectors") (type "KiCad") (uri "${KIPRJMOD}/libraries/kicad_sym/bloss_connectors.kicad_sym") (options "") (descr "BLOSS local connector symbols"))
+	(lib (name "HRS_DF65_vendor") (type "KiCad") (uri "${KIPRJMOD}/libraries/DF65-4P-1.7V(21)/DF65_4P_1_7V_21_ (1)/DF65-4P-1.7V_21_.kicad_sym") (options "") (descr "Vendor symbol library for Hirose DF65-4P-1.7V(21)"))
+	(lib (name "HRS_BM28_vendor") (type "KiCad") (uri "${KIPRJMOD}/libraries/BM28B0_6_10DP_2_0_35V_53_ (1)/BM28B0_6_10DP_2_0_35V_53_/KiCADv6/2026-06-25_10-13-07.kicad_sym") (options "") (descr "Vendor symbol library for Hirose BM28B0.6-10DP/2-0.35V(53)"))
+	(lib (name "BM24_10DP_2_0_35V_53") (type "KiCad") (uri "${KIPRJMOD}/libraries/BM24_10DP_2_0_35V_53_/KiCADv6/2026-11-02_17-26-06.kicad_sym") (options "") (descr ""))
+)

@@ -1,0 +1,96 @@
+(footprint "BANANA_JACK_GENERIC_THT"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "TEMPORARY generic placeholder for a standard 2-pin panel/PCB-mount banana jack (both pins = same electrical node, 2nd pin is the mechanical anti-rotation/reinforcement lug common on real THT banana jacks). No confirmed manufacturer P/N. NOT FOR MANUFACTURING.")
+	(tags "banana jack temporary placeholder")
+	(property "Reference" "J"
+		(at -0.5 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "f6e4998e-9599-4be5-9864-9a50957aa879")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.125)
+			)
+		)
+	)
+	(property "Value" "BANANA_JACK_GENERIC_THT"
+		(at -0.5 -3.5 0)
+		(layer "F.Fab")
+		(uuid "58e96101-6cb5-4f0c-920d-62eb50292c06")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.025)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dba2b8e3-a76e-45e0-a1cd-7563c78c1a3e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "TEMPORARY generic 2-pin banana jack placeholder (both pins shorted, pin 2 = mechanical lug), not a real manufacturer part"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b15ab72-af1d-414d-90da-7b1aab4c2fe8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_rect
+		(start -6 -4)
+		(end 8.5 4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "c953a3c2-c6a9-4514-8fc6-7330bc8acbff")
+	)
+	(fp_text user "GENERIC PLACEHOLDER"
+		(at 1 3 0)
+		(layer "F.Fab")
+		(uuid "402a059d-e9be-47b6-a863-8df03c3d644d")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 3.2 3.2)
+		(drill 1.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers yes)
+		(uuid "7b60afb8-5305-4b21-b1b8-083c1da8bc07")
+	)
+	(pad "1" thru_hole circle
+		(at 5.08 0)
+		(size 1.6 1.6)
+		(drill 0.9)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers yes)
+		(keep_end_layers yes)
+		(uuid "9d4c2f61-2b3f-4e1a-8e3d-6c2f7a0d4b1e")
+	)
+	(embedded_fonts no)
+)

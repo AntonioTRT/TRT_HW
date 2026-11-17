@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "pxi_breakout_footprints") (type "KiCad") (uri "${KIPRJMOD}/libraries/pxi_breakout_footprints.pretty") (options "") (descr "PXIe-2569 breakout board project-specific placeholder footprints"))
+	(lib (name "trt") (type "KiCad") (uri "${KIPRJMOD}/trt.pretty") (options "") (descr ""))
+)

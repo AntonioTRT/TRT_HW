@@ -1,0 +1,14 @@
+(version 1)
+
+# Local exception for the BM28 alternate connector footprints (J2_BM1..J2_BM8, DNP).
+# These footprints use a 0.35mm pad pitch inherent to the BM28B0.6-10DP/2-0.35V(53)
+# part, producing pad-to-pad gaps as small as ~0.117mm within a single footprint.
+# This is normal for the part, not a routing/placement defect.
+# Scope: only PAD-TO-PAD pairs where BOTH pads are inside the same BM28
+# footprint's courtyard (i.e. internal clearance of that footprint only).
+# Global clearance rules, routing clearance, and all other footprints/nets
+# are unaffected.
+(rule "BM28 alternate connector internal pad clearance exception"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.insideCourtyard('J2_BM1') && B.insideCourtyard('J2_BM1')) || (A.insideCourtyard('J2_BM2') && B.insideCourtyard('J2_BM2')) || (A.insideCourtyard('J2_BM3') && B.insideCourtyard('J2_BM3')) || (A.insideCourtyard('J2_BM4') && B.insideCourtyard('J2_BM4')) || (A.insideCourtyard('J2_BM5') && B.insideCourtyard('J2_BM5')) || (A.insideCourtyard('J2_BM6') && B.insideCourtyard('J2_BM6')) || (A.insideCourtyard('J2_BM7') && B.insideCourtyard('J2_BM7')) || (A.insideCourtyard('J2_BM8') && B.insideCourtyard('J2_BM8')))")
+	(constraint clearance (min 0.1mm))
+)

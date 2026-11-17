@@ -1,0 +1,41 @@
+# KiCad build and temporary files
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+~*
+*~
+*.swp
+*.tmp
+
+# KiCad autosave
+.#*.kicad_sch
+.#*.kicad_pcb
+.#*.kicad_pro
+
+# Build outputs
+*.pdf
+*.svg
+*.png
+
+# Generated files
+*.net
+*.txt
+*.rpt
+*.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+*.lnk
+
+# Editor backups
+*.orig
+*.rej
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# KiCad project lock file (can be ignored in git)
+*.kicad_pro~
