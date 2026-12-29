@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.7874,
-          "width": 0.7874
+          "height": 1.0,
+          "width": 1.0
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -649,7 +649,7 @@
         "uuid": "a1b2c3d4-e5f6-4a1b-9c8d-7e6f5a4b3c2d"
       }
     ],
-    "used_designators": "U1-3,P1,SW1,C1-13,Y1,R1-16,J1-11,#PWR1-30,FB1,TP1-4,D1-3,Q1",
+    "used_designators": "U1-3,P1,SW1,C1-13,Y1,R1-17,J1-12,#PWR1-33,FB1,TP1-14,D1-3,Q1,JA3",
     "variants": []
   },
   "sheets": [
