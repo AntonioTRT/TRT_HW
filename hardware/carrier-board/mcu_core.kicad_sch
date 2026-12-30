@@ -12735,7 +12735,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "0"
 			(at 274.32 139.6999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19190,7 +19190,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x04_P2.00mm_Horizontal"
+		(property "Footprint" "303C-321018-30-04:303C-321018-30-04"
 			(at 266.7 109.22 0)
 			(hide yes)
 			(show_name no)
