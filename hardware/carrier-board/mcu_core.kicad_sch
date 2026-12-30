@@ -8187,12 +8187,6 @@
 		(uuid "57254c37-285f-475d-aa1f-b8bcbd811741")
 	)
 	(junction
-		(at 27.94 156.21)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "58d74d5a-fe60-48d2-86b3-84d82cd10244")
-	)
-	(junction
 		(at 267.97 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8215,6 +8209,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "668e61a0-6547-4473-a1f9-c56dbd833249")
+	)
+	(junction
+		(at 27.94 156.21)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6e284728-4896-4506-93e6-360344e2d6bc")
 	)
 	(junction
 		(at 88.9 27.94)
@@ -9978,16 +9978,6 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 163.83) (xy 27.94 165.1)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9dc29566-f547-4379-a3d8-a90fc5a09439")
-	)
-	(wire
-		(pts
 			(xy 133.35 59.69) (xy 135.89 59.69)
 		)
 		(stroke
@@ -10438,6 +10428,16 @@
 	)
 	(wire
 		(pts
+			(xy 27.94 156.21) (xy 46.99 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5b7cb3a-7759-4d6e-a5e1-698cd1445eee")
+	)
+	(wire
+		(pts
 			(xy 262.89 111.76) (xy 267.97 111.76)
 		)
 		(stroke
@@ -10738,7 +10738,7 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 156.21) (xy 27.94 156.21)
+			(xy 15.24 156.21) (xy 27.94 156.21)
 		)
 		(stroke
 			(width 0)
@@ -10755,16 +10755,6 @@
 			(type default)
 		)
 		(uuid "e1fd383b-370c-4bb4-8b34-cd827c3cbe41")
-	)
-	(wire
-		(pts
-			(xy 15.24 156.21) (xy 27.94 156.21)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e486a867-11e4-49d7-8b79-d441f719fd23")
 	)
 	(wire
 		(pts
@@ -10975,6 +10965,16 @@
 			(type default)
 		)
 		(uuid "f8e413e9-15f9-4ade-99dc-c6d25b51675e")
+	)
+	(wire
+		(pts
+			(xy 27.94 163.83) (xy 27.94 165.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc9db6cc-6d42-4f0c-9286-255d5e32a732")
 	)
 	(wire
 		(pts
@@ -19502,88 +19502,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:1N5819")
-		(at 27.94 160.02 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d60c3452-bf84-4244-bf18-06687e0c5b6f")
-		(property "Reference" "D3"
-			(at 30.48 159.0674 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1N5819HW"
-			(at 30.48 161.6074 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 32.385 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.vishay.com/docs/88525/1n5817.pdf"
-			(at 27.94 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "40V 1A Schottky Barrier Rectifier Diode, DO-41"
-			(at 27.94 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f5346a75-92c3-40eb-bb5b-2a3379caafe2")
-		)
-		(pin "1"
-			(uuid "6d83f161-75e0-4124-ba79-f4f2b421f03b")
-		)
-		(instances
-			(project "carrier-board"
-				(path "/a1b2c3d4-e5f6-4a1b-9c8d-7e6f5a4b3c2d/c3d4e5f6-a1b2-4c3d-9e8f-5a4b3c2d1e7a"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MCU_ST_STM32G4:STM32G474RETx")
 		(at 133.35 107.95 0)
 		(unit 1)
@@ -20181,6 +20099,88 @@
 			(project "carrier-board"
 				(path "/a1b2c3d4-e5f6-4a1b-9c8d-7e6f5a4b3c2d/c3d4e5f6-a1b2-4c3d-9e8f-5a4b3c2d1e7a"
 					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Diode:1N5819")
+		(at 27.94 160.02 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e052958d-b52e-4b68-a86e-2275256e7ff9")
+		(property "Reference" "D3"
+			(at 30.48 158.4324 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1N5819HW"
+			(at 30.48 160.9724 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 23.495 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.vishay.com/docs/88525/1n5817.pdf"
+			(at 27.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "40V 1A Schottky Barrier Rectifier Diode, DO-41"
+			(at 27.94 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "fd2442f1-fb18-499d-ac7c-bcd956937aa5")
+		)
+		(pin "1"
+			(uuid "453b2777-ac99-4484-b5ce-4bd5d2c4a468")
+		)
+		(instances
+			(project "carrier-board"
+				(path "/a1b2c3d4-e5f6-4a1b-9c8d-7e6f5a4b3c2d/c3d4e5f6-a1b2-4c3d-9e8f-5a4b3c2d1e7a"
+					(reference "D3")
 					(unit 1)
 				)
 			)
