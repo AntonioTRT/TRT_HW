@@ -13942,7 +13942,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "3892faaf-cbbe-43ac-b654-e1e06f408a2a")
 		(property "Reference" "J5"
 			(at 229.616 104.394 0)
@@ -13964,7 +13964,7 @@
 				)
 			)
 		)
-		(property "Footprint" "303C-321018-30-04:303C-321018-30-04"
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x04_P2.00mm_Horizontal"
 			(at 226.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -21289,7 +21289,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "f7972232-5322-4d1c-b37c-48775d03aea0")
 		(property "Reference" "J4"
 			(at 260.35 104.1399 0)
@@ -21313,7 +21313,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "303C-321018-30-04:303C-321018-30-04"
+		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_1x04_P2.00mm_Horizontal"
 			(at 257.81 109.22 0)
 			(hide yes)
 			(show_name no)
