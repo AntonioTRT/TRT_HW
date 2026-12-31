@@ -1,0 +1,135 @@
+ERC report (2026-12-31T12:19:29, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[label_dangling]: Label not connected
+    ; error
+    @(184.15 mm, 125.73 mm): Label 'SPI_CS / PWM'
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(86.36 mm, 86.36 mm): Symbol C1 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(104.14 mm, 86.36 mm): Symbol C2 [C]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(130.81 mm, 50.80 mm): Vertical Wire, length 2.54 mm
+[footprint_link_issues]: The current configuration does not include the footprint library ''
+    ; warning
+    @(140.97 mm, 54.61 mm): Symbol FB1 [FerriteBead]
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(152.40 mm, 90.17 mm): Horizontal Wire, length 1.27 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(153.67 mm, 72.39 mm): Horizontal Wire, length 2.54 mm
+[unconnected_wire_endpoint]: Unconnected wire endpoint
+    ; warning
+    @(153.67 mm, 74.93 mm): Horizontal Wire, length 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(173.172 mm, 100.33 mm): Symbol TP19 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(151.13 mm, 100.33 mm): Horizontal Wire, length 22.042 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(173.172 mm, 100.33 mm): Horizontal Wire, length 9.708 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(175.793 mm, 107.95 mm): Symbol TP20 Pin 1 [1, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(175.793 mm, 107.95 mm): Horizontal Wire, length 7.087 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.18 mm, 107.95 mm): Horizontal Wire, length 5.613 mm
+
+***** Sheet /mcu_core/
+[pin_not_connected]: Pin not connected
+    ; error
+    @(48.26 mm, 57.15 mm): Symbol J6 Pin A8 [SBU1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(48.26 mm, 59.69 mm): Symbol J6 Pin B8 [SBU2, Bidirectional, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(85.09 mm, 20.32 mm): Symbol #PWR06 Pin 1 [Power input, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(99.06 mm, 38.10 mm): Symbol #PWR02 Pin 1 [Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 85.09 mm): Symbol U1 Pin 55 [PD2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 102.87 mm): Symbol U1 Pin 23 [PC5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 105.41 mm): Symbol U1 Pin 38 [PC6, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 107.95 mm): Symbol U1 Pin 39 [PC7, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 115.57 mm): Symbol U1 Pin 52 [PC10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 118.11 mm): Symbol U1 Pin 53 [PC11, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(115.57 mm, 120.65 mm): Symbol U1 Pin 54 [PC12, Bidirectional, Line]
+[power_pin_not_driven]: Input Power pin not driven by any Output Power pins
+    ; error
+    @(140.97 mm, 59.69 mm): Symbol U1 Pin 29 [VDDA, Power input, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 69.85 mm): Symbol U1 Pin 13 [PA1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 72.39 mm): Symbol U1 Pin 14 [PA2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 74.93 mm): Symbol U1 Pin 17 [PA3, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 77.47 mm): Symbol U1 Pin 18 [PA4, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 90.17 mm): Symbol U1 Pin 43 [PA9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 92.71 mm): Symbol U1 Pin 44 [PA10, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 105.41 mm): Symbol U1 Pin 51 [PA15, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 110.49 mm): Symbol U1 Pin 24 [PB0, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 113.03 mm): Symbol U1 Pin 25 [PB1, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 115.57 mm): Symbol U1 Pin 26 [PB2, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 123.19 mm): Symbol U1 Pin 58 [PB5, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(151.13 mm, 133.35 mm): Symbol U1 Pin 62 [PB9, Bidirectional, Line]
+[pin_not_connected]: Pin not connected
+    ; error
+    @(241.30 mm, 60.96 mm): Symbol Jp1 Pin 5 [Pin_5, Passive, Line]
+
+***** Sheet /peripherals/
+
+***** Sheet /expansion/
+
+ ** ERC messages: 39  Errors 26  Warnings 13
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

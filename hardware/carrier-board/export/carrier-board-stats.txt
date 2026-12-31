@@ -1,0 +1,61 @@
+PCB statistics report
+=====================
+- Date: 31/12/2026 12.19.34
+- Project: carrier-board
+- Board name: carrier-board
+
+Board
+-----
+- Width: 53,3785 mm
+- Height: 68,5500 mm
+- Area: 3613,05 mm²
+- Front copper area: 684,744 mm²
+- Back copper area: 294,638 mm²
+- Min track clearance: 0,2000 mm
+- Min track width: 0,2000 mm
+- Min drill diameter: 0,3000 mm
+- Board stackup thickness: 1,5600 mm
+
+- Front footprint area: 1216,17 mm²
+- Back footprint area: 199,463 mm²
+- Front component density: 33,66 %
+- Back component density: 5,52 %
+Pads
+----
+- Through hole: 40
+- SMD: 223
+- Connector: 6
+- NPTH: 7
+- Castellated: 0
+- Press-fit: 0
+
+Vias
+----
+- Through vias: 72
+- Blind vias: 0
+- Buried vias: 0
+- Micro vias: 0
+
+Components
+----------
+
+|              | Front Side | Back Side | Total |
+|--------------|------------|-----------|-------|
+|THT:          |          7 |         0 |     7 |
+|SMD:          |         58 |         0 |    58 |
+|Unspecified:  |          1 |        21 |    22 |
+|Total:        |         66 |        21 |    87 |
+
+Drill holes
+-----------
+
+| Count | Shape |    X Size |    Y Size | Plated | Via/Pad | Start Layer | Stop Layer |
+|-------|-------|-----------|-----------|--------|---------|-------------|------------|
+|    72 | Round | 0,3000 mm | 0,3000 mm |    PTH |     Via |         Top |     Bottom |
+|    28 | Round | 1,0000 mm | 1,0000 mm |    PTH |     Pad |         Top |     Bottom |
+|     8 | Round | 0,8000 mm | 0,8000 mm |    PTH |     Pad |         Top |     Bottom |
+|     3 | Round | 0,9906 mm | 0,9906 mm |   NPTH |     Pad |         Top |     Bottom |
+|     2 | Round | 0,8000 mm | 0,8000 mm |   NPTH |     Pad |         Top |     Bottom |
+|     2 | Round | 0,6500 mm | 0,6500 mm |   NPTH |     Pad |         Top |     Bottom |
+|     2 |  Slot | 0,6000 mm | 1,7000 mm |    PTH |     Pad |         Top |     Bottom |
+|     2 |  Slot | 0,6000 mm | 1,2000 mm |    PTH |     Pad |         Top |     Bottom |
