@@ -8766,16 +8766,7 @@
 		)
 		(uuid "08037ed2-f860-4d9a-90ee-bb7c85bae0e9")
 	)
-	(wire
-		(pts
-			(xy 231.14 107.95) (xy 237.49 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0a443184-da37-49a2-be17-8dbb574b0fca")
-	)
+
 	(wire
 		(pts
 			(xy 60.96 114.3) (xy 60.96 115.57)
@@ -10456,16 +10447,7 @@
 		)
 		(uuid "abaa3f25-15b3-43a4-ab17-9e57164a8353")
 	)
-	(wire
-		(pts
-			(xy 231.14 115.57) (xy 231.14 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ac5f580a-d8b2-409f-812e-60ca26c42c4f")
-	)
+
 	(wire
 		(pts
 			(xy 153.67 125.73) (xy 151.13 125.73)
@@ -14739,6 +14721,162 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 231.14 115.57 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6249276c-565c-44cc-a29a-51c99b3b1d22")
+		(property "Reference" "#PWR044"
+			(at 231.14 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "5V0"
+			(at 231.14 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 231.14 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cc5ce40-f929-494f-a648-04080734bd07")
+		)
+		(instances
+			(project "carrier-board"
+				(path "/a1b2c3d4-e5f6-4a1b-9c8d-7e6f5a4b3c2d/c3d4e5f6-a1b2-4c3d-9e8f-5a4b3c2d1e7a"
+					(reference "#PWR044")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "power:GND")
+		(at 231.14 107.95 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d224fdfe-9dec-4f1a-bbed-3d9c33da9cfa")
+		(property "Reference" "#PWR045"
+			(at 231.14 114.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 231.14 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 231.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 231.14 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1af28d50-a44b-4403-b33a-860023a2b539")
+		)
+		(instances
+			(project "carrier-board"
+				(path "/a1b2c3d4-e5f6-4a1b-9c8d-7e6f5a4b3c2d/c3d4e5f6-a1b2-4c3d-9e8f-5a4b3c2d1e7a"
+					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
 		(at 226.06 110.49 0)
 		(unit 1)
@@ -14747,7 +14885,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "3892faaf-cbbe-43ac-b654-e1e06f408a2a")
 		(property "Reference" "J5"
 			(at 229.616 104.394 0)
@@ -14759,7 +14897,7 @@
 				)
 			)
 		)
-		(property "Value" "Conn_01x04_Pin"
+		(property "Value" "HC-CX-PH254-1x4PW-4050B-E"
 			(at 223.774 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14769,7 +14907,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "HC_Magnetic:HC-CX-PH254-1x4PW-4050B-E"
 			(at 226.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -14780,7 +14918,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8b5fa3ec799fd1b70bd99c10de111f79.pdf?productCode=C56314289"
 			(at 226.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -14791,7 +14929,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
+		(property "Description" "Hong Cheng magnetic pogo connector, 1x4, 2.54mm pitch, right-angle, 3A (LCSC C56314289)"
 			(at 226.06 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -22557,7 +22695,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(uuid "f7972232-5322-4d1c-b37c-48775d03aea0")
 		(property "Reference" "J4"
 			(at 260.35 104.1399 0)
@@ -22570,7 +22708,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Conn_01x04_Socket"
+		(property "Value" "HC-CX-PH254-1x4PW-4050B-E"
 			(at 256.032 124.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22581,7 +22719,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal"
+		(property "Footprint" "HC_Magnetic:HC-CX-PH254-1x4PW-4050B-E"
 			(at 257.81 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -22592,7 +22730,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/8b5fa3ec799fd1b70bd99c10de111f79.pdf?productCode=C56314289"
 			(at 257.81 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -22603,7 +22741,7 @@
 				)
 			)
 		)
-		(property "Description" "Generic connector, single row, 01x04, script generated"
+		(property "Description" "Hong Cheng magnetic pogo connector, 1x4, 2.54mm pitch, right-angle, 3A (LCSC C56314289)"
 			(at 257.81 109.22 0)
 			(hide yes)
 			(show_name no)
